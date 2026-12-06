@@ -1,5 +1,5 @@
 # GUARDIAN MAKERS
-### Dai visibilità all’aria del tuo laboratorio. / Make your workshop’s air visible.
+### Segui la stampa. Scopri come cambia il tuo ambiente. / Follow your print. See how your environment changes.
 
 **Monitoraggio ambientale per maker e stampa 3D · Versione definitiva 1.2.1**
 
@@ -13,6 +13,25 @@ Controlli il primo layer, scegli il materiale, perfezioni ogni dettaglio. Ma men
 **GUARDIAN MAKERS nasce per portare sul banco di ogni maker una visione più completa dell’aria del proprio spazio di lavoro.** Riunisce misure ambientali, grafici e avvisi in un’interfaccia touch: un punto di osservazione accanto alle tue stampanti, da consultare durante tutta la giornata.
 
 ![GUARDIAN MAKERS — panoramica delle misure ambientali](assets/Screen_EN_1_ottimizzata.png)
+
+### Il cuore del progetto: l’ambiente durante la stampa
+
+**La stampa procede. Ma come cambia l’aria mentre il tuo oggetto prende forma?** È qui che GUARDIAN esprime la sua funzione più interessante: affiancare il monitoraggio ambientale al lavoro della stampante e aiutarti a leggere ciò che accade nel tempo.
+
+**Grafici da esplorare.** Seleziona un parametro e osservane l’andamento su **2, 6, 12 o 24 ore**. Una lettura è un istante; una curva racconta quando compare una variazione, quanto dura e come evolve nel corso della giornata.
+
+**Un’analisi dedicata alla stampa.** Dalla pagina stampante, la funzione **ANALISI** riunisce i valori **prima della stampa, medi e di picco**, in base ai campioni disponibili. Puoi osservare la sessione e confrontare le variazioni dei parametri ambientali con il lavoro in corso. Le registrazioni CSV su microSD permettono di approfondire e confrontare sessioni successive, annotando materiale e condizioni del laboratorio.
+
+**Un esempio da provare:** osserva l’ambiente prima di iniziare, segui i grafici durante il lavoro e consulta media e picchi della sessione. Ripeti l’osservazione dopo un ricambio d’aria: quali differenze emergono? Sono osservazioni dell’ambiente, non una misura isolata delle emissioni della stampante.
+
+### La pagina PRINTER 3D: la stampa ha il suo spazio
+
+GUARDIAN dedica una pagina alla stampante attiva, alle informazioni sul lavoro e all’accesso all’analisi ambientale della stampa.
+
+- **Con anteprima:** quando il profilo è abilitato e il file 3MF è accessibile, l’immagine del modello rende immediatamente riconoscibile il lavoro che stai seguendo. Nella configurazione documentata, l’anteprima è abilitata per A1.
+- **Con anteprima non disponibile:** la pagina mantiene il suo ruolo di monitoraggio della stampante e di accesso ad ANALISI anche senza l’immagine del modello. Nella configurazione documentata, l’anteprima è disabilitata per X2D; sugli altri profili la disponibilità dipende dalla configurazione e dall’accesso al file. Un’anteprima assente non significa che la stampa sia ferma.
+
+**Il punto di forza è questo: seguire insieme il progetto che stai stampando e l’ambiente in cui lo realizzi.**
 
 ### Perché un maker dovrebbe monitorare il proprio laboratorio
 
@@ -59,6 +78,25 @@ Nel progetto sono state connesse **A1, X2D e X1 Carbon**. GUARDIAN dispone di du
 You watch the first layer, choose your material and refine every detail. But while the printer runs for hours, how well do you know the environment around it?
 
 **GUARDIAN MAKERS brings a broader view of workshop air to the maker’s bench.** Environmental readings, charts and alerts come together on a touchscreen: a companion beside your printers that you can check throughout the day.
+
+### The heart of the project: your environment during a print
+
+**Your print is progressing. How is the air changing while your object takes shape?** This is where GUARDIAN becomes especially useful: bringing environmental monitoring alongside the printer’s work and helping you explore changes over time.
+
+**Charts to explore.** Choose a parameter and view its trend over **2, 6, 12 or 24 hours**. A reading captures a moment; a curve shows when a change appears, how long it lasts and how it develops throughout the day.
+
+**Dedicated print analysis.** From the printer page, **ANALYSIS** brings together **before-print, average and peak values**, based on the samples available. Observe the session and compare environmental changes with the work in progress. CSV recordings on microSD support further exploration and comparisons between sessions, with notes on material and workshop conditions.
+
+**Try this:** observe the room before starting, follow the charts during the print, then review the session’s averages and peaks. Repeat after airing the room: what differences emerge? These are observations of the environment, not an isolated measurement of printer emissions.
+
+### The 3D PRINTER page: a dedicated view of your print
+
+GUARDIAN gives the active printer its own page, with job information and access to environmental print analysis.
+
+- **With preview:** when enabled for the profile and an accessible 3MF is available, the model image makes the job immediately recognisable. Preview is enabled for A1 in the documented configuration.
+- **With preview unavailable:** the page still provides printer monitoring and access to ANALYSIS without the model image. Preview is disabled for X2D in the documented configuration; availability on other profiles depends on configuration and file access. A missing preview does not mean printing has stopped.
+
+**This is GUARDIAN’s defining feature: following both the object you are making and the environment where you make it.**
 
 ### Why environmental monitoring belongs in a maker’s workshop
 
