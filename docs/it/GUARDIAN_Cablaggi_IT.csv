@@ -1,0 +1,20 @@
+﻿Gruppo;Connettore origine;Pin;Colore filo;Funzione;Destinazione / stato
+SEN69C → PCB J4 (SENSIRION);SEN69C;1;Rosso;VDD / +3,3 V;PCB J4 · pin 1 (3V3)
+SEN69C → PCB J4 (SENSIRION);SEN69C;2;Nero;GND;PCB J4 · pin 2 (GND)
+SEN69C → PCB J4 (SENSIRION);SEN69C;3;Verde;SDA / dati I2C;PCB J4 · pin 4 (SDA)
+SEN69C → PCB J4 (SENSIRION);SEN69C;4;Giallo;SCL / clock I2C;PCB J4 · pin 3 (SCL)
+SEN69C → PCB J4 (SENSIRION);SEN69C;5;Blu;GND duplicato;Non usato: scollegare e isolare
+SEN69C → PCB J4 (SENSIRION);SEN69C;6;Viola;VDD duplicato;Non usato: scollegare e isolare
+Freenove → PCB J7 (FREENOVE);Freenove P5;1;Rosso;GND / massa;PCB J7 · pin 1 (GND)
+Freenove → PCB J7 (FREENOVE);Freenove P4;3;Giallo;SDA / GPIO19;PCB J7 · pin 3 (SDA)
+Freenove → PCB J7 (FREENOVE);Freenove P4;4;Verde;SCL / GPIO20;PCB J7 · pin 2 (SCL)
+Freenove → PCB J7 (FREENOVE);PCB J7;4;Nessun filo;NC;Non collegato
+Freenove → PCB J7 (FREENOVE);Freenove P5;Altri;—;Non utilizzati;Scollegare e isolare singolarmente
+Alimentazione 5 V → PCB J1 / J2;USB posteriore;GND;Nero;GND;PCB J1 · pin 1 (GND)
+Alimentazione 5 V → PCB J1 / J2;USB posteriore;VCC;Rosso;+5 V;PCB J1 · pin 2 (+5V)
+Alimentazione 5 V → PCB J1 / J2;USB laterale;GND;Arancione;GND;PCB J2 · pin 1 (GND)
+Alimentazione 5 V → PCB J1 / J2;USB laterale;VCC;Rosso;+5 V;PCB J2 · pin 2 (+5V)
+BME280 innestato su PCB J6;PCB J6;1;Senza filo;+3,3 V;BME280 · VIN
+BME280 innestato su PCB J6;PCB J6;2;Senza filo;GND;BME280 · GND
+BME280 innestato su PCB J6;PCB J6;3;Senza filo;SCL / GPIO20;BME280 · SCL
+BME280 innestato su PCB J6;PCB J6;4;Senza filo;SDA / GPIO19;BME280 · SDA

@@ -1,3 +1,18 @@
+# Aggiornamenti / Updates
+
+## 6 dicembre / December 2026 — GUARDIAN 1.2.1 definitivo / final
+
+- Manuali IT/EN di 60 pagine e presentazioni IT/EN di 45 slide aggiornati.
+- Nuove schermate inglesi HOME, MORE, BME280 e nota OMS; copertina PowerPoint scura mantenuta.
+- Cablaggi con connettore, pin, colore e funzione; rosso P5.1 = GND; USB laterale rosso +5 V e arancione GND.
+- Immagine PCB con dicitura BME280; guide del contenitore ed esploso aggiornati.
+- Stampanti collegate A1, X2D, X1 Carbon; due profili, una connessione attiva.
+- Sketch definitivo 1.2.1 distribuito soltanto nel repository privato.
+
+English: final bilingual manuals, presentations and wiring tables; new English screen photographs, BME280 PCB visualisation and dark cover. Connected printers: A1, X2D and X1 Carbon; two profiles, one active connection. Final sketch distributed privately.
+
+## Archivio / Archive
+
 # Ultimi aggiornamenti / Latest updates
 
 ## 23 novembre 2026 — GUARDIAN POWER Rev J

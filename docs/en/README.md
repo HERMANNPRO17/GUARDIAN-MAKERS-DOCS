@@ -1,7 +1,9 @@
-# English documents
+# GUARDIAN 1.2.1 — English
 
-[Full index and videos](../README.md)
+Final edition · 6 December 2026. 60-page manual and 45-slide presentation.
 
-1. [PDF presentation](GUARDIAN_Presentation_EN.pdf)
-2. [Installation and user manual](GUARDIAN_Manual_EN.pdf)
-3. [PowerPoint presentation](GUARDIAN_Presentation_EN.pptx)
+- [GUARDIAN_Manual_EN.pdf](GUARDIAN_Manual_EN.pdf)
+- [GUARDIAN_Presentation_EN.pdf](GUARDIAN_Presentation_EN.pdf)
+- [GUARDIAN_Presentation_EN.pptx](GUARDIAN_Presentation_EN.pptx)
+- [GUARDIAN_Cablaggi_EN.pdf](GUARDIAN_Cablaggi_EN.pdf)
+- [GUARDIAN_Cablaggi_EN.csv](GUARDIAN_Cablaggi_EN.csv)

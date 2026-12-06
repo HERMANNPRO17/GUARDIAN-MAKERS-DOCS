@@ -1,0 +1,20 @@
+﻿Group;Source connector;Pin;Wire colour;Function;Destination / status
+SEN69C → PCB J4 (SENSIRION);SEN69C;1;Red;VDD / +3,3 V;PCB J4 · pin 1 (3V3)
+SEN69C → PCB J4 (SENSIRION);SEN69C;2;Black;GND;PCB J4 · pin 2 (GND)
+SEN69C → PCB J4 (SENSIRION);SEN69C;3;Green;SDA / I2C data;PCB J4 · pin 4 (SDA)
+SEN69C → PCB J4 (SENSIRION);SEN69C;4;Yellow;SCL / I2C clock;PCB J4 · pin 3 (SCL)
+SEN69C → PCB J4 (SENSIRION);SEN69C;5;Blue;Duplicate GND;Unused: disconnect and insulate
+SEN69C → PCB J4 (SENSIRION);SEN69C;6;Purple;Duplicate VDD;Unused: disconnect and insulate
+Freenove → PCB J7 (FREENOVE);Freenove P5;1;Red;GND / ground;PCB J7 · pin 1 (GND)
+Freenove → PCB J7 (FREENOVE);Freenove P4;3;Yellow;SDA / GPIO19;PCB J7 · pin 3 (SDA)
+Freenove → PCB J7 (FREENOVE);Freenove P4;4;Green;SCL / GPIO20;PCB J7 · pin 2 (SCL)
+Freenove → PCB J7 (FREENOVE);PCB J7;4;No wire;NC;Not connected
+Freenove → PCB J7 (FREENOVE);Freenove P5;Other;—;Not used;Disconnect and insulate separately
+5 V power → PCB J1 / J2;Rear USB;GND;Black;GND;PCB J1 · pin 1 (GND)
+5 V power → PCB J1 / J2;Rear USB;VCC;Red;+5 V;PCB J1 · pin 2 (+5V)
+5 V power → PCB J1 / J2;Side USB;GND;Orange;GND;PCB J2 · pin 1 (GND)
+5 V power → PCB J1 / J2;Side USB;VCC;Red;+5 V;PCB J2 · pin 2 (+5V)
+BME280 plugged into PCB J6;PCB J6;1;No wire;+3,3 V;BME280 · VIN
+BME280 plugged into PCB J6;PCB J6;2;No wire;GND;BME280 · GND
+BME280 plugged into PCB J6;PCB J6;3;No wire;SCL / GPIO20;BME280 · SCL
+BME280 plugged into PCB J6;PCB J6;4;No wire;SDA / GPIO19;BME280 · SDA

@@ -1,7 +1,9 @@
-# Documenti in italiano
+# GUARDIAN 1.2.1 — Italiano
 
-[Indice completo e video](../README.md)
+Edizione definitiva · 6 dicembre 2026. Manuale di 60 pagine e presentazione di 45 slide.
 
-1. [Presentazione PDF](GUARDIAN_Presentazione_IT.pdf)
-2. [Manuale di installazione e utilizzo](GUARDIAN_Manuale_IT.pdf)
-3. [Presentazione PowerPoint](GUARDIAN_Presentazione_IT.pptx)
+- [GUARDIAN_Manuale_IT.pdf](GUARDIAN_Manuale_IT.pdf)
+- [GUARDIAN_Presentazione_IT.pdf](GUARDIAN_Presentazione_IT.pdf)
+- [GUARDIAN_Presentazione_IT.pptx](GUARDIAN_Presentazione_IT.pptx)
+- [GUARDIAN_Cablaggi_IT.pdf](GUARDIAN_Cablaggi_IT.pdf)
+- [GUARDIAN_Cablaggi_IT.csv](GUARDIAN_Cablaggi_IT.csv)

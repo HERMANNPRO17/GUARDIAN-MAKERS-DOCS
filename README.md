@@ -1,64 +1,38 @@
-# GUARDIAN MAKERS
+# GUARDIAN MAKERS 1.2.1
 
-## Ultimi aggiornamenti / Latest updates
+**Versione definitiva · Final version — 6 dicembre / December 2026**
 
-**23 novembre 2026 — PCB Rev J:** aggiunti fori alternativi per morsetti di alimentazione a passo 5,08 mm, mantenendo il passo 2,54 mm. File tecnici aggiornati nel privato; collaudo fisico da eseguire. Manuali e presentazioni invariati. [Dettagli](CHANGELOG.md).
+Monitoraggio ambientale per spazi maker e stampa 3D. Environmental monitoring for maker spaces and 3D printing.
 
-**23 November 2026 — PCB Rev J:** added alternative 5.08 mm power-terminal holes, retaining the 2.54 mm positions. Technical files updated privately; physical testing pending. Manuals and presentations unchanged.
+## Documentazione / Documentation
 
-**16 novembre 2026 — GUARDIAN POWER:** progettata la PCB di alimentazione dedicata, con predisposizione per un eventuale BMP280. Attendiamo i circuiti per il collaudo fisico. Manuali e presentazioni restano invariati; i file PCB rimangono privati. [Dettagli](CHANGELOG.md).
+| Lingua / Language | Manuale / Manual | Presentazione / Presentation | PowerPoint | Cablaggi / Wiring |
+|---|---|---|---|---|
+| Italiano | [PDF](docs/it/GUARDIAN_Manuale_IT.pdf) | [PDF](docs/it/GUARDIAN_Presentazione_IT.pdf) | [PPTX](docs/it/GUARDIAN_Presentazione_IT.pptx) | [PDF](docs/it/GUARDIAN_Cablaggi_IT.pdf) · [CSV](docs/it/GUARDIAN_Cablaggi_IT.csv) |
+| English | [PDF](docs/en/GUARDIAN_Manual_EN.pdf) | [PDF](docs/en/GUARDIAN_Presentation_EN.pdf) | [PPTX](docs/en/GUARDIAN_Presentation_EN.pptx) | [PDF](docs/en/GUARDIAN_Cablaggi_EN.pdf) · [CSV](docs/en/GUARDIAN_Cablaggi_EN.csv) |
 
-**16 November 2026 — GUARDIAN POWER:** dedicated power PCB designed, with provision for an optional BMP280. Board delivery and physical testing are pending. Manuals and presentations are unchanged; PCB files remain private. [Details](CHANGELOG.md).
+Manuali di 60 pagine; presentazioni di 45 slide. Copertina PowerPoint in ambiente scuro, PCB con dicitura BME280 e nuove fotografie dell'interfaccia inglese. Cablaggi distinti per connettore, pin, colore, funzione e destinazione.
 
-**Nuova funzione: Verifica e correzioni.** Menu tecnico protetto da PIN per confrontare le letture con strumenti di riferimento, gestire le correzioni e consultare il registro tecnico. Include le operazioni dedicate alla CO2. Non equivale a una certificazione del dispositivo.
+60-page manuals and 45-slide presentations. Dark studio PowerPoint cover, PCB visualisation labelled BME280 and new English-interface photographs. Wiring tables distinguish connector, pin, colour, function and destination.
 
-**New feature: Verification and corrections.** A PIN-protected technical menu for reference comparisons, correction profiles, dedicated CO2 operations and a technical log. This does not constitute device certification.
+## Configurazione / Configuration
 
-**29 ottobre 2026:** documenti organizzati per lingua, indice download e video. Edizione documentale: **28 ottobre 2026**.
+Freenove ESP32-S3, Sensirion SEN69C, BME280, PCB GUARDIAN POWER e contenitore con guide. La conversione HCHO usa pressione locale BME280 e temperatura SEN69C; quota e pressione stimata al livello del mare sono separate. La nota OMS riguarda la media HCHO su 30 minuti.
 
-**[Leggi tutte le ultime modifiche / Read the latest changes](CHANGELOG.md)**
+Freenove ESP32-S3, Sensirion SEN69C, BME280, GUARDIAN POWER PCB and an enclosure with PCB guides. HCHO conversion uses local BME280 pressure and SEN69C temperature; altitude and estimated sea-level pressure are separate. The WHO HCHO reference applies to a 30-minute average.
 
+Stampanti collegate al progetto: **A1, X2D e X1 Carbon**. Due profili configurabili, una sola stampante monitorata alla volta. Printers connected to the project: **A1, X2D and X1 Carbon**. Two configurable profiles; one printer monitored at a time.
 
-**[Indice documenti / Document index](docs/README.md)**
+Alimentazione USB laterale: rosso +5 V, arancione GND. Il rosso del cavo Freenove P5.1 è invece GND. Usare una sola sorgente di alimentazione.
 
-**Monitoraggio ambientale per spazi maker e stampa 3D · Environmental monitoring for maker spaces and 3D printing**
+Side USB supply: red +5 V, orange GND. The red Freenove P5.1 wire is GND. Use one power source at a time.
 
-![GUARDIAN MAKERS](assets/GUARDIAN.png)
+![PCB GUARDIAN POWER BME280](assets/PCB_BME280_fotografica.png)
 
-## Documentazione italiana
+Visualizzazione fotografica della PCB con serigrafia BME280 corretta nell'immagine; non sostituisce i file di fabbricazione. Photographic PCB visualisation with corrected BME280 labels; it does not replace manufacturing files.
 
-Edizione aggiornata **28 ottobre 2026**.
+Il firmware e i file tecnici PCB restano nel repository privato. Firmware and PCB design files remain private.
 
-- [Presentazione PDF](docs/it/GUARDIAN_Presentazione_IT.pdf)
-- [Presentazione PowerPoint](docs/it/GUARDIAN_Presentazione_IT.pptx)
-- [Manuale di installazione e utilizzo PDF](docs/it/GUARDIAN_Manuale_IT.pdf)
-- [Video di presentazione in italiano (MP4)](video/GUARDIAN_Video_IT.mp4)
+[Indice documenti / Document index](docs/README.md) · [Cronologia / Changelog](CHANGELOG.md) · [Condizioni / Notice](NOTICE.md)
 
-GUARDIAN affianca le misure ambientali all'andamento della stampa, con storico, esportazione dei dati e consultazione da PC e smartphone. Questo repository contiene esclusivamente la documentazione pubblica: firmware e progetti meccanici non sono inclusi.
-
-Il collaudo del collegamento alla stampante è stato eseguito con Bambu Lab A1 e X1 Carbon. Il collegamento utilizza i protocolli Bambu Lab; la compatibilità con altri modelli deve essere verificata. Altri marchi non sono dichiarati supportati.
-
-GUARDIAN è un dispositivo di monitoraggio, non uno strumento di misura professionale certificato. Per il confronto con i riferimenti PM su 24 ore occorrono 24 ore complete di registrazione valida. Le schermate mostrano dimostrazioni reali anche su periodi parziali: valori bassi non attestano da soli la sicurezza dell'aria. Fonti, condizioni e limiti sono descritti nei documenti.
-
-## English documentation
-
-Updated edition **28 October 2026**.
-
-- [PDF presentation](docs/en/GUARDIAN_Presentation_EN.pdf)
-- [PowerPoint presentation](docs/en/GUARDIAN_Presentation_EN.pptx)
-- [Installation and user manual PDF](docs/en/GUARDIAN_Manual_EN.pdf)
-- [English presentation video (MP4)](video/GUARDIAN_Video_EN.mp4)
-
-GUARDIAN brings environmental readings together with printing progress, historical data, export features and access from computers and smartphones. This repository contains public documentation only; firmware and mechanical design files are not included.
-
-Printer connectivity was tested with Bambu Lab A1 and X1 Carbon and uses Bambu Lab protocols. Compatibility with other models requires verification; support for other brands is not claimed.
-
-GUARDIAN is a monitoring device, not a certified professional measuring instrument. Comparison with 24-hour PM references requires a full 24 hours of valid recording. The screenshots show real demonstrations, including partial recording periods: low readings alone do not establish that the air is safe. Sources, conditions and limitations are explained in the documents.
-
-Both presentations contain 40 slides. Device photographs retain the original on-screen language; English explanations accompany them.
-
----
-
-Per seguire gli aggiornamenti / To follow updates: **Watch** this repository.
-
-[Provenienza e diritti / Attribution and rights](NOTICE.md)
+GUARDIAN è un monitor ambientale: la versione definitiva non costituisce una certificazione metrologica. GUARDIAN is an environmental monitor: final release status is not metrological certification.
