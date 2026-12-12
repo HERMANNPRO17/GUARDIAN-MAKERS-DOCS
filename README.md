@@ -144,7 +144,15 @@ Calibration, comparison methods, operation and technical details are covered in 
 | Italiano | [PDF](docs/it/GUARDIAN_Manuale_IT.pdf) | [PDF](docs/it/GUARDIAN_Presentazione_IT.pdf) | [PPTX](docs/it/GUARDIAN_Presentazione_IT.pptx) | [PDF](docs/it/GUARDIAN_Cablaggi_IT.pdf) · [CSV](docs/it/GUARDIAN_Cablaggi_IT.csv) |
 | English | [PDF](docs/en/GUARDIAN_Manual_EN.pdf) | [PDF](docs/en/GUARDIAN_Presentation_EN.pdf) | [PPTX](docs/en/GUARDIAN_Presentation_EN.pptx) | [PDF](docs/en/GUARDIAN_Cablaggi_EN.pdf) · [CSV](docs/en/GUARDIAN_Cablaggi_EN.csv) |
 
-Manuali di 60 pagine e presentazioni di 45 slide. / 60-page manuals and 45-slide presentations.
+Manuali di 65 pagine e presentazioni di 51 slide. / 65-page manuals and 51-slide presentations.
+
+### Installazione di GUARDIAN 1.2.1 con Arduino IDE
+
+[Guida illustrata in italiano · 8 pagine](docs/it/GUARDIAN_Arduino_LVGL_IT.pdf) · [Scarica il kit LVGL (ZIP)](docs/it/GUARDIAN_Kit_Arduino_LVGL_IT.zip)
+
+Per configurare LVGL 9.5.0 segui le pagine 3 e 4 di questa guida aggiornata. Copia `lv_conf.h` in `libraries/lvgl/src` nella cartella degli sketch. Questa procedura sostituisce le indicazioni di pagina 17 del manuale italiano.
+
+Il kit contiene la guida, la configurazione LVGL, la licenza e lo sketch di verifica. **Usa solo Verifica (Ctrl+R) per Verifica_LVGL.ino.** Il firmware di GUARDIAN è fornito separatamente.
 
 Il firmware e i file tecnici PCB restano nel repository privato. / Firmware and PCB design files remain private.
 
